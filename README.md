@@ -35,9 +35,9 @@ Here's what the code looks like when its running:
 
 
 ## How to Play
-Open Strudel in your browser.
-Copy the project code.
-Paste the code into the Strudel editor.
-Click the Play button or press Ctrl + Enter.
-Enjoy the music!
+Open Strudel in your browser.   
+Copy the project code.    
+Paste the code into the Strudel editor.   
+Click the Play button or press Ctrl + Enter.   
+Enjoy the music!    
 
