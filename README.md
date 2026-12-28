@@ -41,3 +41,7 @@ Paste the code into the Strudel editor.
 Click the Play button or press Ctrl + Enter.   
 Enjoy the music!    
 
+---
+## License
+
+This work is licenced under the MIT Licence – further information can be found in the [LICENSE.md](LICENSE.md) file.
